@@ -1,1 +1,14 @@
 .idea
+.vscode
+
+node_modules
+
+dist
+public
+
+*.log
+npm-debug.log*
+
+.env
+.env.local
+.env.*.local
