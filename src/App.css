@@ -16,6 +16,8 @@
   --border-glow: rgba(0, 229, 255, 0.3);
 
   --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
 
   --radius-sm: 4px;
   --radius-md: 8px;
